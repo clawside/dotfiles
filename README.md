@@ -6,6 +6,48 @@ The interface is in **Spanish** (saludo, widgets, reloj).
 
 ![My rice](screenshot.jpg)
 
+## Requirements
+
+**Environment:** Arch/Fedora with Wayland and Hyprland. Tested on **Fedora 44** with `hyprland 0.57.2`.
+
+### Core
+
+| Package | What for |
+|---|---|
+| `hyprland` | Wayland compositor |
+| `quickshell` | Glyph bar, launcher, dashboard, widgets (Qt6) |
+| `fish` | Shell (prompt lives in `fish/functions/fish_prompt.fish`) |
+| `matugen` | Generates colors from the wallpaper |
+| `hyprpaper` | Wallpaper |
+| `hyprlock` | Lock screen |
+| `hypridle` | Idle daemon |
+| `qt6-qtwayland`, `qt6-declarative` | Quickshell deps |
+| `doto`, `space-grotesk` fonts | Fonts used by the rice (in `glyph/fonts/`) |
+
+### Apps used by the rice
+
+| Package | What for |
+|---|---|
+| `alacritty` / `kitty` | Terminals |
+| `rofi` (rofi-wayland) | Launcher |
+| `mako` | Notifications |
+| `cava` | Audio visualizer (round Glyph Matrix) |
+| `btop` | System monitor |
+| `fastfetch` | System info on the shell |
+| `spicetify` | Spotify theming |
+| `grim`, `slurp`, `wl-copy`, `wl-paste`, `cliphist`, `wtype` | Screenshots, clipboard, typing |
+| `firefox` + Glyph Live Theme extension | Themed Firefox |
+
+### Fonts (bundled)
+
+`Doto` (display), `Space Grotesk` (text), `Space Mono`, JetBrainsMono Nerd, MapleMono Nerd.
+
+### Install notes
+
+1. Copy the dirs you want to `~/.config/` (or `~/.local/share/glyph/config/` for the Glyph source).
+2. Fonts: copy `glyph/fonts/*` to `~/.local/share/fonts/` and run `fc-cache -f`.
+3. Reload the shell / re-login (Hyprland 0.57 needs a relogin to pick up Lua binds).
+
 ## What is inside
 
     glyph/         Glyph rice source: fish, hypr, kitty, quickshell, fonts, qtengine
