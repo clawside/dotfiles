@@ -1,0 +1,11 @@
+[colors.primary]
+background = "#131313"
+foreground = "#e5e2e1"
+
+[colors.cursor]
+cursor = "#c3c8c4"
+text = "#131313"
+
+[colors.selection]
+background = "#252424"
+text = "#f7f4f3"

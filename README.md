@@ -16,6 +16,11 @@ The interface is in **Spanish** (saludo, widgets, reloj).
       fonts/        fonts
       qtengine/     Qt engine config
 
+## Terminal (alacritty)
+
+`alacritty/alacritty.toml` — terminal config with the Glyph palette (black background, `#D71921` red accent, Space Grotesk / Doto style).
+`alacritty/matugen.toml` — template so matugen re-generates the colors from the wallpaper.
+
 ## Firefox theme
 
 Firefox is themed to match the rice:

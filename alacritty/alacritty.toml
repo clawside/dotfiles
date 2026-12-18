@@ -1,0 +1,64 @@
+# Alacritty — tema Glyph (Nothing OS)
+# Los colores primarios los reescribe matugen desde el wallpaper
+# (~/.config/alacritty/matugen.toml). Aquí van fuente, ventana y los 16 ANSI.
+
+[general]
+import = ["/home/clawside/.config/alacritty/matugen.toml"]
+
+[window]
+padding = { x = 20, y = 18 }
+dynamic_padding = true
+decorations = "None"
+opacity = 0.96
+blur = false
+
+[font]
+size = 11.0
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+unfocused_hollow = true
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[selection]
+save_to_clipboard = true
+
+[mouse]
+hide_when_typing = true
+
+[colors.normal]
+black   = "#1A1519"
+red     = "#C7303D"
+green   = "#7F9A84"
+yellow  = "#C49A6C"
+blue    = "#6F7FB0"
+magenta = "#B8487A"
+cyan    = "#6E9AA0"
+white   = "#CFC4C3"
+
+[colors.bright]
+black   = "#4A3D45"
+red     = "#E0525C"
+green   = "#9DB8A2"
+yellow  = "#DDB78B"
+blue    = "#8E9CC9"
+magenta = "#D46C9A"
+cyan    = "#8FBAC0"
+white   = "#E9DFDD"
+
+[keyboard]
+bindings = [
+  { key = "Equals", mods = "Control", action = "IncreaseFontSize" },
+  { key = "Minus",  mods = "Control", action = "DecreaseFontSize" },
+  { key = "NumpadAdd", mods = "Control", action = "IncreaseFontSize" },
+  { key = "NumpadSubtract", mods = "Control", action = "DecreaseFontSize" },
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+]
