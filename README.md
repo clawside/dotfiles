@@ -1,6 +1,6 @@
 # dotfiles
 
-My personal Linux setup: **Hyprland** desktop with the **Glyph** rice (Quickshell), **fish** shell with a custom prompt, matugen theming, and kitty/alacritty terminals.
+My personal Linux setup: **Hyprland** desktop with the **Glyph** rice (Quickshell), **fish** shell with a custom prompt, matugen theming, and alacritty terminal.
 
 The interface is in **Spanish** (saludo, widgets, reloj).
 
@@ -28,7 +28,7 @@ The interface is in **Spanish** (saludo, widgets, reloj).
 
 | Package | What for |
 |---|---|
-| `alacritty` / `kitty` | Terminals |
+| `alacritty` | Terminal |
 | `rofi` (rofi-wayland) | Launcher |
 | `mako` | Notifications |
 | `cava` | Audio visualizer (round Glyph Matrix) |
@@ -50,12 +50,12 @@ The interface is in **Spanish** (saludo, widgets, reloj).
 
 ## What is inside
 
-    glyph/         Glyph rice source: fish, hypr, kitty, quickshell, fonts, qtengine
+    glyph/         Glyph rice source: fish, hypr, fish, quickshell, fonts, qtengine
     hypr/          Hyprland config (keybinds, rules, anims)
     quickshell/    Quickshell config
     fish/          fish shell: config + custom prompt
     alacritty/     alacritty.toml + matugen template
-    kitty/         kitty terminal config
+
     fastfetch/     fastfetch config (Fedora logo, dot art)
     cava/          cava audio visualizer
     btop/          btop system monitor
