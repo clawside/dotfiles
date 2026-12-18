@@ -2,7 +2,9 @@
 
 My personal Linux setup: **Hyprland** desktop with the **Glyph** rice (Quickshell), **fish** shell with a custom prompt, matugen theming, and kitty terminal.
 
-![My rice](screenshot.png)
+The interface is in **Spanish** (saludo, widgets, reloj).
+
+![My rice](screenshot.jpg)
 
 ## What is inside
 
