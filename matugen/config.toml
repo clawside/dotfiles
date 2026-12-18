@@ -1,0 +1,40 @@
+# matugen: paleta del rice derivada del wallpaper (esquema content: conserva el tono de la imagen)
+# el acento de GTK/rofi/kitty sale de {{colors.primary}}
+
+[config]
+
+[templates.alacritty]
+input_path = '~/.config/matugen/templates/alacritty.toml'
+output_path = '~/.config/alacritty/matugen.toml'
+
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk3.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk4.css'
+output_path = '~/.config/gtk-4.0/matugen-colors.css'
+
+[templates.rofi]
+input_path = '~/.config/matugen/templates/rofi.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.qtengine]
+input_path = '~/.config/matugen/templates/qtengine.colors'
+output_path = '~/.config/qtengine.colors'
+
+[templates.glyph]
+input_path = '~/.config/matugen/templates/glyph-palette.json'
+output_path = '~/.config/glyph/palette.json'
+
+[templates.firefox_inicio]
+input_path = '~/.config/matugen/templates/firefox-inicio.css'
+output_path = '~/firefox-inicio/colors.css'
+
+[templates.firefox_chrome]
+input_path = '~/.config/matugen/templates/firefox-chrome.css'
+output_path = '~/.config/mozilla/firefox/ff-theme.css'
+
+[templates.firefox_theme_json]
+input_path = '~/.config/matugen/templates/firefox-theme.json'
+output_path = '~/.local/share/ff-theme/theme.json'

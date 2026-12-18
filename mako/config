@@ -1,0 +1,15 @@
+font=Maple Mono NF 11
+background-color=#141619e6
+text-color=#d4d7dc
+border-color=#3a414b
+border-size=1
+border-radius=10
+padding=12
+margin=12
+width=340
+default-timeout=5000
+anchor=top-right
+
+[urgency=high]
+border-color=#c26b6b
+default-timeout=0

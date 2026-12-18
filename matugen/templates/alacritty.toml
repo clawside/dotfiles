@@ -1,0 +1,11 @@
+[colors.primary]
+background = "{{colors.background.default.hex}}"
+foreground = "{{colors.on_background.default.hex}}"
+
+[colors.cursor]
+cursor = "{{colors.primary.default.hex}}"
+text = "{{colors.background.default.hex}}"
+
+[colors.selection]
+background = "{{colors.surface_container.default.hex}}"
+text = "{{colors.on_surface.default.hex}}"

@@ -1,0 +1,9 @@
+/* generado por matugen desde el wallpaper — no editar a mano */
+* {
+  bg:      {{colors.background.default.hex}}e6;
+  surface: {{colors.surface_container.default.hex}};
+  border:  {{colors.surface_container_high.default.hex}};
+  fg:      {{colors.on_surface.default.hex}};
+  muted:   {{colors.outline.default.hex}};
+  accent:  {{colors.primary.default.hex}};
+}

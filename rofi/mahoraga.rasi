@@ -1,0 +1,29 @@
+@import "colors.rasi"
+* {
+  background-color: transparent;
+  text-color: @fg;
+}
+window {
+  width: 480px;
+  background-color: @bg;
+  border: 1px;
+  border-color: @border;
+  border-radius: 12px;
+  padding: 16px;
+}
+mainbox { spacing: 12px; children: [inputbar, listview]; }
+inputbar {
+  background-color: @surface;
+  border-radius: 8px;
+  padding: 10px 12px;
+  children: [prompt, entry];
+  spacing: 10px;
+}
+prompt { text-color: @muted; }
+entry { placeholder: "buscar…"; placeholder-color: @muted; }
+listview { lines: 8; spacing: 4px; scrollbar: false; }
+element { padding: 8px 12px; border-radius: 8px; spacing: 10px; }
+element selected { background-color: @surface; }
+element-icon { size: 20px; }
+element-text { vertical-align: 0.5; }
+element-text selected { text-color: @fg; }

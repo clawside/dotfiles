@@ -1,0 +1,11 @@
+{
+  "bg": "{{colors.background.default.hex}}",
+  "s1": "{{colors.surface_container_low.default.hex}}",
+  "s2": "{{colors.surface_container.default.hex}}",
+  "s3": "{{colors.surface_container_high.default.hex}}",
+  "mute": "{{colors.outline.default.hex}}",
+  "grey": "{{colors.on_surface_variant.default.hex}}",
+  "fg": "{{colors.on_surface.default.hex}}",
+  "ink": "{{colors.background.default.hex}}",
+  "red": "{{colors.primary.default.hex}}"
+}

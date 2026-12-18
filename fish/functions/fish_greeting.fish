@@ -1,0 +1,1 @@
+/home/clawside/.local/share/glyph/config/fish/functions/fish_greeting.fish

@@ -1,0 +1,9 @@
+/* generado por matugen desde el wallpaper — no editar a mano */
+* {
+  bg:      #131313e6;
+  surface: #252424;
+  border:  #2f2f2f;
+  fg:      #f7f4f3;
+  muted:   #9ca09e;
+  accent:  #c3c8c4;
+}
