@@ -16,6 +16,14 @@ The interface is in **Spanish** (saludo, widgets, reloj).
       fonts/        fonts
       qtengine/     Qt engine config
 
+## Firefox theme
+
+Firefox is themed to match the rice:
+
+- **Glyph Live Theme** extension handles the colors through Firefox theme API.
+- `firefox/userChrome.css` — shape tweaks only (rounded tabs, no bottom border).
+- `firefox/ff-theme.css` — matugen-generated palette from the wallpaper (dark surfaces, same colors as the bar).
+
 ## Credits
 
 This rice is based on **graph-rice** by **Nebelung-cloud** and the **glyph-rice** fork by **yasakei**:

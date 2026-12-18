@@ -1,0 +1,5 @@
+/* Los colores los maneja la extensión Glyph Live Theme (API theme).
+   Aquí solo ajustes de forma, para no competir con ella. */
+
+.tabbrowser-tab .tab-background{ border-radius: 8px 8px 0 0 !important; }
+#navigator-toolbox{ border-bottom: none !important; }

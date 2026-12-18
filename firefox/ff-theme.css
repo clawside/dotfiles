@@ -1,0 +1,52 @@
+/* Firefox chrome — generado por matugen desde el wallpaper */
+:root{
+  --lwt-accent-color: #131313 !important;
+  --lwt-text-color: #e5e2e1 !important;
+  --toolbar-bgcolor: #131313 !important;
+  --toolbar-color: #e5e2e1 !important;
+  --tab-selected-bgcolor: #2f2f2f !important;
+  --tab-selected-textcolor: #f7f4f3 !important;
+  --arrowpanel-background: #252424 !important;
+  --arrowpanel-color: #f7f4f3 !important;
+}
+
+/* barras: color del wallpaper, explícito por si el tema lo ignora */
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar{
+  background-color: #131313 !important;
+  background-image: none !important;
+  color: #e5e2e1 !important;
+  border-bottom: 1px solid #717573 !important;
+  box-shadow: none !important;
+}
+
+/* barra de direcciones */
+#urlbar-background,
+#searchbar{
+  background-color: #252424 !important;
+  border: 1px solid #717573 !important;
+  color: #f7f4f3 !important;
+}
+#urlbar[focused] #urlbar-background{
+  border-color: #c3c8c4 !important;
+  box-shadow: none !important;
+}
+
+/* pestañas */
+.tabbrowser-tab .tab-background{
+  border-radius: 8px 8px 0 0 !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+.tabbrowser-tab[selected] .tab-background{
+  background-color: #2f2f2f !important;
+  border-bottom: 2px solid #c3c8c4 !important;
+}
+.tabbrowser-tab:hover .tab-background{
+  background-color: #252424 !important;
+}
+.tab-label{
+  color: #e5e2e1 !important;
+}
